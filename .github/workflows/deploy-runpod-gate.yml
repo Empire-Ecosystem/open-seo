@@ -21,7 +21,7 @@ permissions:
 
 jobs:
   deploy:
-    if: github.repository == 'osamagweaa/open-seo' && github.ref == 'refs/heads/main'
+    if: github.repository == 'Empire-Ecosystem/open-seo' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
